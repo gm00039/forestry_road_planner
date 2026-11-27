@@ -1,14 +1,14 @@
-# Forestry Road Gradient Checker
+# Forestry Road Planner
 
 ## License
 
-Forestry Road Gradient Checker is free software. You may redistribute and modify it under the GNU General Public License as published by the Free Software Foundation, either version 2 or, at your option, any later version (GPL-2.0-or-later). See [LICENSE](LICENSE) for the full terms.
+Forestry Road Planner is free software. You may redistribute and modify it under the GNU General Public License as published by the Free Software Foundation, either version 2 or, at your option, any later version (GPL-2.0-or-later). See [LICENSE](LICENSE) for the full terms.
 
-The plugin provides two QGIS Desktop toolbar actions under **Plugins → Forestry roads**. Use a ground DEM with elevations in metres in band 1. For the switchback site search, set the project to a projected CRS with metre units.
+The plugin provides two QGIS Desktop toolbar actions under **Plugins → Forestry Road Planner**. Use a ground DEM with elevations in metres in band 1. For the switchback site search, set the project to a projected CRS with metre units.
 
 ## Check a road
 
-Select one continuous line feature and open **Forestry Road Gradient Checker**. Choose the road and DEM, set the station interval and side-slope reach, then click **Analyse selected road**. Use **Smart stations** to introduce stations at detected grade breaks. Drag interior stations on the profile to recalculate adjacent sections. In the table, **Highlight matches** labels the sections exceeding your grade threshold. Grades are signed in the analysis direction. Left and right are relative to that direction.
+Select one continuous line feature and open **Gradient Checker**. Choose the road and DEM, set the station interval and side-slope reach, then click **Analyse selected road**. Use **Smart stations** to introduce stations at detected grade breaks. Drag interior stations on the profile to recalculate adjacent sections. In the table, **Highlight matches** labels the sections exceeding your grade threshold. Grades are signed in the analysis direction. Left and right are relative to that direction.
 
 ## Compare switchbacks
 

@@ -61,15 +61,15 @@ class RoadPlugin:
 
     def initGui(self):
         icon = QIcon(str(Path(__file__).with_name("icon.png")))
-        self.action = QAction(icon, "Forestry Road Gradient Checker", self.iface.mainWindow())
+        self.action = QAction(icon, "Gradient Checker", self.iface.mainWindow())
         self.action.triggered.connect(self.show)
-        self.iface.addPluginToMenu("Forestry roads", self.action)
+        self.iface.addPluginToMenu("Forestry Road Planner", self.action)
         self.iface.addToolBarIcon(self.action)
         curve_icon = QIcon(str(Path(__file__).with_name("switchback.png")))
         self.switch_action = QAction(curve_icon,
                                      "Switchback Planner", self.iface.mainWindow())
         self.switch_action.triggered.connect(self.show_planner)
-        self.iface.addPluginToMenu("Forestry roads", self.switch_action)
+        self.iface.addPluginToMenu("Forestry Road Planner", self.switch_action)
         self.iface.addToolBarIcon(self.switch_action)
 
     def show_planner(self):
@@ -90,7 +90,7 @@ class RoadPlugin:
 
     def unload(self):
         self.iface.removeToolBarIcon(self.switch_action)
-        self.iface.removePluginMenu("Forestry roads", self.switch_action)
+        self.iface.removePluginMenu("Forestry Road Planner", self.switch_action)
         self.switch_action.deleteLater()
         if self.planner:
             self.planner.dispose()
@@ -98,7 +98,7 @@ class RoadPlugin:
             self.planner.deleteLater()
             self.planner = None
         self.iface.removeToolBarIcon(self.action)
-        self.iface.removePluginMenu("Forestry roads", self.action)
+        self.iface.removePluginMenu("Forestry Road Planner", self.action)
         self.action.deleteLater()
         if self.dock:
             self.dock.dispose()
@@ -109,7 +109,7 @@ class RoadPlugin:
 
 class RoadDock(QDockWidget):
     def __init__(self, iface):
-        super().__init__("Forestry Road Gradient Checker", iface.mainWindow())
+        super().__init__("Gradient Checker", iface.mainWindow())
         self.setObjectName("ForestryRoadGradientDock")
         self.iface = iface
         self.road = None
