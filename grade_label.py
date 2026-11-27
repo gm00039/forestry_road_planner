@@ -7,7 +7,7 @@ from qgis.PyQt.QtWidgets import QGraphicsRectItem, QGraphicsSimpleTextItem
 def grade_label(canvas, point, grade, colour, tangent=None):
     marker = QgsVertexMarker(canvas)
     marker.setCenter(point)
-    marker.setIconType(QgsVertexMarker.ICON_NONE if tangent else QgsVertexMarker.ICON_CIRCLE)
+    marker.setIconType(QgsVertexMarker.IconType.ICON_NONE if tangent else QgsVertexMarker.IconType.ICON_CIRCLE)
     marker.setIconSize(4)
     marker.setColor(colour)
     marker.setZValue(1000)

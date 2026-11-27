@@ -349,7 +349,7 @@ class SwitchbackDock(QDockWidget):
         if not kept and result.worst is not None:
             r = result.readings[result.worst]
             marker = QgsRubberBand(self.canvas,Qgis.GeometryType.Point)
-            marker.setIcon(QgsRubberBand.ICON_CIRCLE)
+            marker.setIcon(QgsRubberBand.IconType.ICON_CIRCLE)
             marker.setIconSize(10)
             marker.setColor(QColor("#212121"))
             marker.setToGeometry(QgsGeometry.fromPointXY(result.turn.point((r.start+r.end)/2)),self.crs)
