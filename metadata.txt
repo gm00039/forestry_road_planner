@@ -2,9 +2,12 @@
 name=Forestry Road Gradient Checker
 description=Check forestry road grades and side slopes, and compare switchback alignments and earthworks against a ground DEM.
 about=Inspect a selected road profile or place and compare circular switchbacks using a ground DEM with elevations in metres.
-version=0.5.4
+version=0.5.5
 license=GPL-2.0-or-later
-changelog=Added the maintainer contact for publication.
+changelog=Added the public source repository, project homepage, and issue tracker for the first experimental submission.
+homepage=https://github.com/gm00039/forestry_road_planner#readme
+repository=https://github.com/gm00039/forestry_road_planner
+tracker=https://github.com/gm00039/forestry_road_planner/issues
 icon=icon.png
 qgisMinimumVersion=3.40
 qgisMaximumVersion=4.99
